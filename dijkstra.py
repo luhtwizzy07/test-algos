@@ -5,7 +5,7 @@ def dijkstra(graph, start):
     n = len(graph)
     dist = [float('inf')] * n
 
-    dist[start] = 0
+    dist[start] = float('inf')
     pq = [(0, start)]
 
     while pq:
